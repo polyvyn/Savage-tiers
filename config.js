@@ -1,11 +1,5 @@
-// Public browser configuration
-
 window.SAVAGE_CONFIG = {
-
-  supabaseUrl: "sb_publishable_IGSFst3UHuybLL6zxXoewg__TAA6vBL",
-
-  supabaseAnonKey: "https://tetmydampardnvmjvsgh.supabase.co/rest/v1/",
-
+  supabaseUrl: "https://tetmydampardnvmjvsgh.supabase.co/rest/v1/",
+  supabaseAnonKey: "sb_publishable_IGSFst3UHuybLL6zxXoewg__TAA6vBL",
   discordInvite: "https://discord.gg/GFxqTmVqU"
-
 };
